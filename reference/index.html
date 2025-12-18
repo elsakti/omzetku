@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Platform pencatatan omset dan manajemen program Sekolah Pencetak Wirausaha (SPW). Monitoring real-time untuk sekolah, guru, dan siswa.">
+    <meta name="theme-color" content="#FFCD43">
+    <title>Omzetku - Solusi Sekolah Pencetak Wirausaha</title>
+    
+    <!-- Preconnect to Font Origins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Optimized Font Loading (Non-blocking) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    </noscript>
+
+    <!-- Critical CSS (Inlined & Minified) -->
+    <style>
+    :root{--primary:#FFCD43;--primary-hover:#E6B93D;--primary-light:#FFF3D1;--secondary:#1D65A6;--secondary-hover:#16528A;--secondary-light:#E8F4FC;--background:#F4F4F4;--surface:#FFFFFF;--text-primary:#1A1A2E;--text-secondary:#4A4A68;--text-muted:#646478;--border:#E0E0E8;--success:#22C55E;--warning:#F59E0B;--font-heading:'Poppins',sans-serif;--font-body:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;--container-max:1200px;--header-height:70px;--border-radius:8px;--border-radius-lg:16px;--shadow-sm:0 1px 2px rgba(0,0,0,0.05);--shadow-md:0 4px 6px rgba(0,0,0,0.07);--shadow-lg:0 10px 25px rgba(0,0,0,0.1);--shadow-xl:0 20px 40px rgba(0,0,0,0.12);--transition-base:250ms ease;--transition-bounce:500ms cubic-bezier(0.68,-0.55,0.265,1.55)}*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;font-size:100%}body{font-family:var(--font-body);background-color:var(--background);color:var(--text-primary);line-height:1.6;overflow-x:hidden}img,svg{max-width:100%;display:block}a{text-decoration:none;color:inherit;transition:color var(--transition-base)}ul{list-style:none}.container{width:100%;max-width:var(--container-max);margin:0 auto;padding:0 1.5rem}.text-center{text-align:center}.text-white{color:white}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}h1,h2,h3,h4{font-family:var(--font-heading);color:var(--text-primary);font-weight:700;line-height:1.2}p{color:var(--text-secondary)}.highlight-text{color:var(--secondary);position:relative;z-index:1}.highlight-text::after{content:'';position:absolute;bottom:2px;left:0;width:100%;height:12px;background-color:var(--primary-light);z-index:-1;opacity:.7}.btn{display:inline-flex;align-items:center;justify-content:center;padding:.75rem 1.5rem;border-radius:var(--border-radius);font-weight:600;font-size:1rem;cursor:pointer;transition:transform var(--transition-base),box-shadow var(--transition-base),background-color var(--transition-base);border:none;font-family:var(--font-heading)}.btn:active{transform:scale(.98)}.btn-primary{background-color:var(--primary);color:var(--text-primary)}.btn-primary:hover{background-color:var(--primary-hover);box-shadow:0 4px 12px rgba(255,205,67,.4);transform:translateY(-2px)}.btn-secondary{background-color:transparent;color:var(--text-primary);border:1px solid var(--border)}.btn-secondary:hover{border-color:var(--text-primary);background-color:rgba(0,0,0,.02)}.btn-lg{padding:1rem 2rem;font-size:1.125rem}.navbar{position:fixed;top:0;left:0;width:100%;height:var(--header-height);background-color:var(--surface);z-index:1000;transition:box-shadow var(--transition-base)}.navbar.scrolled{box-shadow:var(--shadow-sm)}.navbar-container{height:100%;display:flex;align-items:center;justify-content:space-between}.logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.25rem;font-family:var(--font-heading)}.logo-icon{display:flex;align-items:center;justify-content:center;width:36px;height:36px;background-color:var(--primary);border-radius:8px;color:var(--text-primary)}.nav-links{display:flex;align-items:center;gap:2rem}.nav-link{font-weight:500;color:var(--text-secondary);font-size:.95rem}.nav-link:hover{color:var(--text-primary)}.mobile-menu-btn{display:none;background:none;border:none;cursor:pointer;padding:.5rem}.hamburger{display:block;width:24px;height:2px;background-color:var(--text-primary);position:relative;transition:background-color var(--transition-base)}.hamburger::before,.hamburger::after{content:'';position:absolute;width:24px;height:2px;background-color:var(--text-primary);transition:transform var(--transition-base),top var(--transition-base)}.hamburger::before{top:-8px}.hamburger::after{top:8px}.hero-section{padding-top:calc(var(--header-height) + 4rem);padding-bottom:4rem;overflow:hidden}.hero-container{display:grid;grid-template-columns:1fr;gap:3rem;align-items:center}.hero-headline{font-size:2.5rem;margin-bottom:1.5rem;letter-spacing:-.02em}.hero-subheadline{font-size:1.125rem;margin-bottom:2.5rem;max-width:500px}.hero-actions{display:flex;gap:1rem;flex-wrap:wrap}.hero-visual{position:relative;display:flex;justify-content:center}.hero-card{background:var(--surface);border-radius:var(--border-radius-lg);box-shadow:var(--shadow-xl);padding:1.5rem;width:100%;max-width:400px;position:relative;z-index:2;border:1px solid var(--border)}.card-header{display:flex;gap:6px;margin-bottom:1.5rem}.dot{width:10px;height:10px;border-radius:50%}.red{background-color:#FF5F56}.yellow{background-color:#FFBD2E}.green{background-color:#27C93F}.card-body-visual{display:flex;flex-direction:column;gap:1.5rem}.chart-mockup{display:flex;align-items:flex-end;gap:12px;height:100px;padding-bottom:10px;border-bottom:2px solid var(--background)}.bar{width:20%;background-color:var(--secondary-light);border-radius:4px 4px 0 0}.bar-1{height:40%}.bar-2{height:60%}.bar-3{height:50%}.bar-4{height:80%;background-color:var(--secondary)}.stats-mockup{display:flex;flex-direction:column;gap:8px}.stat-line{height:10px;background-color:var(--background);border-radius:4px;width:100%}.w-70{width:70%}.abstract-shape{position:absolute;border-radius:50%;z-index:1}.shape-1{width:200px;height:200px;background-color:var(--primary-light);top:-40px;right:-40px;opacity:.5}.shape-2{width:150px;height:150px;background-color:var(--secondary-light);bottom:-30px;left:-30px;opacity:.6}.floating-badge{position:absolute;background:var(--surface);padding:.75rem 1.25rem;border-radius:50px;box-shadow:var(--shadow-lg);display:flex;align-items:center;gap:.5rem;font-weight:700;font-size:.875rem;bottom:20px;right:-20px;z-index:3;border:1px solid var(--border);font-family:var(--font-heading)}.fade-in-up{opacity:0;transform:translateY(30px);transition:opacity .8s ease-out,transform .8s ease-out}.fade-in-up.visible{opacity:1;transform:translateY(0)}.delay-100{transition-delay:100ms}.delay-200{transition-delay:200ms}.delay-300{transition-delay:300ms}@media (min-width:768px){.hero-container{grid-template-columns:1.2fr 1fr}.hero-headline{font-size:3.5rem}}@media (min-width:992px){.mobile-menu-btn{display:none}.nav-links{position:static;flex-direction:row;background:none;padding:0;width:auto;height:auto;box-shadow:none;transform:none;opacity:1;visibility:visible}}@media (max-width:991px){.nav-links{position:absolute;top:var(--header-height);left:0;width:100%;background-color:var(--surface);flex-direction:column;padding:2rem;box-shadow:var(--shadow-lg);transform:translateY(-20px);opacity:0;visibility:hidden;transition:all var(--transition-base)}.nav-links.active{transform:translateY(0);opacity:1;visibility:visible}.mobile-menu-btn{display:block}.mobile-menu-btn.active .hamburger{background-color:transparent}.mobile-menu-btn.active .hamburger::before{transform:rotate(45deg);top:0}.mobile-menu-btn.active .hamburger::after{transform:rotate(-45deg);top:0}.nav-cta{width:100%;text-align:center}}
+    </style>
+
+    <!-- Load Remaining CSS Asynchronously -->
+    <link rel="preload" href="style.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="style.css"></noscript>
+
+    <!-- Deferred JavaScript (Non-blocking) -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header id="navbar" class="navbar">
+        <div class="container navbar-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">O</span>
+                <span class="logo-text">Omzetku</span>
+            </a>
+            
+            <button class="mobile-menu-btn" aria-label="Buka menu navigasi">
+                <span class="hamburger"></span>
+            </button>
+
+            <nav class="nav-links">
+                <a href="#about" class="nav-link">Tentang</a>
+                <a href="#features" class="nav-link">Fitur</a>
+                <a href="#roadmap" class="nav-link">Roadmap</a>
+                <a href="#audience" class="nav-link">Solusi</a>
+                <a href="#cta" class="btn btn-primary nav-cta">Mulai Sekarang</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content fade-in-up">
+                    <h1 class="hero-headline">Data Omset Rapi,<br><span class="highlight-text">Wirausaha Sekolah Tumbuh</span></h1>
+                    <p class="hero-subheadline">
+                        Platform digital terintegrasi untuk Sekolah Pencetak Wirausaha (SPW). Pantau perkembangan bisnis siswa, kelola laporan, dan cetak pengusaha muda tanpa ribet administrasi.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#cta" class="btn btn-primary">Daftarkan Sekolah</a>
+                        <a href="#features" class="btn btn-secondary">Pelajari Fitur</a>
+                    </div>
+                </div>
+                <div class="hero-visual fade-in-up delay-200">
+                    <div class="abstract-shape shape-1"></div>
+                    <div class="abstract-shape shape-2"></div>
+                    <div class="hero-card">
+                        <div class="card-header">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                        </div>
+                        <div class="card-body-visual">
+                            <div class="chart-mockup">
+                                <div class="bar bar-1"></div>
+                                <div class="bar bar-2"></div>
+                                <div class="bar bar-3"></div>
+                                <div class="bar bar-4"></div>
+                            </div>
+                            <div class="stats-mockup">
+                                <div class="stat-line"></div>
+                                <div class="stat-line w-70"></div>
+                            </div>
+                        </div>
+                        <div class="floating-badge badge-1">
+                            <span class="icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--success);"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+                            </span>
+                            <span>Omset +24%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust & Social Proof -->
+        <section class="trust-section">
+            <div class="container">
+                <h2 class="sr-only">Statistik Pencapaian</h2>
+                <div class="trust-grid" id="counter-section">
+                    <div class="trust-item fade-in-up">
+                        <div class="counter" data-target="220">0</div>
+                        <span class="plus">+</span>
+                        <p>Sekolah Mitra</p>
+                    </div>
+                    <div class="trust-item fade-in-up delay-100">
+                        <div class="counter" data-target="5000">0</div>
+                        <span class="plus">+</span>
+                        <p>Siswa Wirausaha</p>
+                    </div>
+                    <div class="trust-item fade-in-up delay-200">
+                        <h2 class="counter-text" style="font-size: 2.5rem; color: var(--secondary); font-weight: 700; display: inline-block; font-family: var(--font-heading); line-height: 1.2; margin: 0;">Nasional</h2>
+                        <p>Jangkauan Program</p>
+                    </div>
+                </div>
+                <p class="trust-quote fade-in-up delay-300">
+                    "Dipercaya institusi pendidikan di berbagai provinsi untuk digitalisasi laporan SPW."
+                </p>
+            </div>
+        </section>
+
+        <!-- About Platform -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="section-header text-center fade-in-up">
+                    <h2 class="section-title">Apa itu Omzetku?</h2>
+                    <p class="section-desc">
+                        Bagian dari gerakan Sekolah Pencetak Wirausaha (SPW), kami membantu sekolah beralih dari pencatatan manual ke ekosistem digital yang terukur.
+                    </p>
+                </div>
+
+                <div class="highlight-grid">
+                    <div class="highlight-card fade-in-up">
+                        <div class="card-icon-wrapper">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                        </div>
+                        <h3>Pencatatan Terstruktur</h3>
+                        <p>Format standar industri yang mengajarkan siswa disiplin administrasi sejak dini.</p>
+                    </div>
+                    <div class="highlight-card fade-in-up delay-100">
+                        <div class="card-icon-wrapper secondary">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                        </div>
+                        <h3>Monitoring Real-time</h3>
+                        <p>Guru pembimbing dapat memantau grafik perkembangan omset siswa kapan saja.</p>
+                    </div>
+                    <div class="highlight-card fade-in-up delay-200">
+                        <div class="card-icon-wrapper warning">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="12" y1="18" x2="12" y2="12"></line><line x1="9" y1="15" x2="15" y2="15"></line></svg>
+                        </div>
+                        <h3>Laporan Otomatis</h3>
+                        <p>Data siap ekspor untuk kebutuhan evaluasi sekolah dan dinas pendidikan.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline / Roadmap -->
+        <section id="roadmap" class="roadmap-section">
+            <div class="container">
+                <div class="section-header text-center fade-in-up">
+                    <h2 class="section-title">Fokus Kami di 2025</h2>
+                    <p class="section-desc">Komitmen berkelanjutan untuk inovasi pendidikan kewirausahaan.</p>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-line"></div>
+                    
+                    <div class="timeline-item fade-in-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Q1 2025</span>
+                            <h3>Export Data Lanjutan</h3>
+                            <p>Format pelaporan baru sesuai standar dinas terbaru.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item fade-in-up delay-100">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Q2 2025</span>
+                            <h3>Dashboard Monitoring V2</h3>
+                            <p>Visualisasi data yang lebih mendalam untuk admin sekolah.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item fade-in-up delay-200">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Q3 2025</span>
+                            <h3>Pendaftaran Kilat</h3>
+                            <p>Sistem onboarding sekolah baru dipangkas menjadi &lt; 2 menit.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item fade-in-up delay-300">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Q4 2025</span>
+                            <h3>Ekspansi Nasional</h3>
+                            <p>Target menjangkau 500+ sekolah SPW baru di Indonesia Timur.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature Grid -->
+        <section id="features" class="features-section">
+            <div class="container">
+                <div class="section-header text-center fade-in-up">
+                    <h2 class="section-title">Fitur Utama</h2>
+                </div>
+                
+                <div class="features-grid">
+                    <!-- Feature 1 -->
+                    <div class="feature-card fade-in-up">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                        </div>
+                        <h3>Autentikasi Aman</h3>
+                        <p>Akses terpisah dan aman untuk peran Admin, Guru, dan Siswa.</p>
+                    </div>
+
+                    <!-- Feature 2 -->
+                    <div class="feature-card fade-in-up delay-100">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path></svg>
+                        </div>
+                        <h3>Input Omset Cepat</h3>
+                        <p>Form sederhana untuk mencatat transaksi harian maupun rekap bulanan.</p>
+                    </div>
+
+                    <!-- Feature 3 -->
+                    <div class="feature-card fade-in-up delay-200">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                        </div>
+                        <h3>Monitoring Guru</h3>
+                        <p>Guru dapat memvalidasi data dan memberikan feedback langsung.</p>
+                    </div>
+
+                    <!-- Feature 4 -->
+                    <div class="feature-card fade-in-up">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+                        </div>
+                        <h3>Analisis Data</h3>
+                        <p>Data tersimpan rapi dan divisualisasikan untuk kemudahan analisis.</p>
+                    </div>
+
+                    <!-- Feature 5 -->
+                    <div class="feature-card fade-in-up delay-100">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+                        </div>
+                        <h3>Dashboard Admin</h3>
+                        <p>Kontrol penuh atas data sekolah, kelas, dan akun pengguna.</p>
+                    </div>
+
+                    <!-- Feature 6 -->
+                    <div class="feature-card fade-in-up delay-200">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+                        </div>
+                        <h3>Manajemen Akun</h3>
+                        <p>Kemudahan pengaturan profil dan reset password mandiri.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Audience Section -->
+        <section id="audience" class="audience-section">
+            <div class="container">
+                <div class="section-header text-center fade-in-up">
+                    <h2 class="section-title">Siapa yang Terbantu?</h2>
+                </div>
+
+                <div class="audience-wrapper">
+                    <!-- Sekolah -->
+                    <div class="audience-item fade-in-up">
+                        <div class="audience-icon-wrapper primary">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l8-4 8 4v14"/><path d="M17 21v-8"/><path d="M7 21v-8"/></svg>
+                        </div>
+                        <div class="audience-content">
+                            <h3>SEKOLAH</h3>
+                            <p>Kelola program kewirausahaan dengan data yang terukur. Hasilkan laporan akurat untuk stakeholder tanpa proses manual yang melelahkan.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Guru -->
+                    <div class="audience-item fade-in-up">
+                        <div class="audience-icon-wrapper secondary">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                        </div>
+                        <div class="audience-content">
+                            <h3>GURU PEMBIMBING</h3>
+                            <p>Pantau perkembangan wirausaha siswa secara real-time. Fokus pada pembimbingan strategi bisnis, bukan sekadar rekap data.</p>
+                        </div>
+                    </div>
+
+                    <!-- Siswa -->
+                    <div class="audience-item fade-in-up">
+                        <div class="audience-icon-wrapper success">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                        </div>
+                        <div class="audience-content">
+                            <h3>SISWA WIRAUSAHA</h3>
+                            <p>Catat omset usaha dengan mudah lewat HP. Bangun portofolio bisnis dan habit pencatatan keuangan sejak dini.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section id="cta" class="cta-section">
+            <div class="container">
+                <div class="cta-card fade-in-up">
+                    <div class="cta-decoration dec-1"></div>
+                    <div class="cta-decoration dec-2"></div>
+                    <h2 class="cta-title">Bangun ekosistem wirausaha sekolah Anda.</h2>
+                    <p class="cta-subtitle">Data rapi. Monitoring jelas. Dampak nyata.</p>
+                    <a href="#" class="btn btn-primary btn-lg pulse-animation">Mulai Sekarang →</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-text text-white">Omzetku</span>
+                    <p>Platform Pencatatan Omset untuk Sekolah Pencetak Wirausaha (SPW).</p>
+                </div>
+                <div class="footer-links">
+                    <!-- Links could go here if needed -->
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Omzetku. Mendukung generasi wirausaha muda Indonesia.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
