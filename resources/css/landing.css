@@ -1,21 +1,23 @@
 /* Landing Page Critical CSS */
 :root {
-    --landing-primary: #FFCD43;
-    --landing-primary-hover: #E6B93D;
-    --landing-primary-light: #FFF3D1;
-    --landing-secondary: #1D65A6;
-    --landing-secondary-hover: #16528A;
-    --landing-secondary-light: #E8F4FC;
-    --landing-background: #F4F4F4;
-    --landing-surface: #FFFFFF;
-    --landing-text-primary: #1A1A2E;
-    --landing-text-secondary: #4A4A68;
+    --landing-primary: #ffcd43;
+    --landing-primary-hover: #e6b93d;
+    --landing-primary-light: #fff3d1;
+    --landing-secondary: #1d65a6;
+    --landing-secondary-hover: #16528a;
+    --landing-secondary-light: #e8f4fc;
+    --landing-background: #f4f4f4;
+    --landing-surface: #ffffff;
+    --landing-text-primary: #1a1a2e;
+    --landing-text-secondary: #4a4a68;
     --landing-text-muted: #646478;
-    --landing-border: #E0E0E8;
-    --landing-success: #22C55E;
-    --landing-warning: #F59E0B;
+    --landing-border: #e0e0e8;
+    --landing-success: #22c55e;
+    --landing-warning: #f59e0b;
     --landing-font-heading: 'Poppins', sans-serif;
-    --landing-font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --landing-font-body:
+        'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+        sans-serif;
     --landing-container-max: 1200px;
     --landing-header-height: 70px;
     --landing-border-radius: 8px;
@@ -30,8 +32,8 @@
 
 /* Force light mode for landing page - override dark mode */
 body:has(.hero-section) {
-    background-color: #F4F4F4 !important;
-    color: #1A1A2E !important;
+    background-color: #f4f4f4 !important;
+    color: #1a1a2e !important;
 }
 
 /* Container & Layout */
@@ -71,7 +73,9 @@ body:has(.hero-section) {
     font-weight: 600;
     font-size: 1rem;
     cursor: pointer;
-    transition: transform var(--landing-transition-base), box-shadow var(--landing-transition-base),
+    transition:
+        transform var(--landing-transition-base),
+        box-shadow var(--landing-transition-base),
         background-color var(--landing-transition-base);
     border: none;
     font-family: var(--landing-font-heading);
@@ -196,7 +200,9 @@ body:has(.hero-section) {
     width: 24px;
     height: 2px;
     background-color: var(--landing-text-primary);
-    transition: transform var(--landing-transition-base), top var(--landing-transition-base);
+    transition:
+        transform var(--landing-transition-base),
+        top var(--landing-transition-base);
 }
 
 .hamburger::before {
@@ -382,7 +388,9 @@ body:has(.hero-section) {
 .fade-in-up {
     opacity: 0;
     transform: translateY(30px);
-    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    transition:
+        opacity 0.8s ease-out,
+        transform 0.8s ease-out;
 }
 
 .fade-in-up.visible {
@@ -477,4 +485,46 @@ body:has(.hero-section) {
         width: 100%;
         text-align: center;
     }
+}
+
+/* Modern Utilities */
+.glass {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.glass-dark {
+    background: rgba(26, 26, 46, 0.8);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+.animate-float {
+    animation: float 6s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+    animation: float 6s ease-in-out 3s infinite;
+}
+
+.bg-grid-pattern {
+    background-size: 40px 40px;
+    background-image:
+        linear-gradient(to right, rgba(0, 0, 0, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(0, 0, 0, 0.05) 1px, transparent 1px);
 }

@@ -2,6 +2,7 @@
 import { type LandingNavItem } from '@/types';
 import { Link } from '@inertiajs/vue3';
 import { ref, onMounted } from 'vue';
+import { login } from '@/routes';
 
 const isOpen = ref(false);
 const isScrolled = ref(false);
@@ -69,7 +70,7 @@ onMounted(() => {
             </Link>
 
                 <Link
-                    href="#cta"
+                    :href="login.url()"
                     class="inline-flex items-center justify-center px-6 py-3 bg-primary text-primary-foreground font-[Poppins] font-semibold rounded-lg hover:bg-primary-hover transition-all duration-[250ms] hover:shadow-[0_4px_12px_rgba(255,205,67,0.4)] hover:-translate-y-0.5 active:scale-[0.98]"
                 >
                     Mulai Sekarang
