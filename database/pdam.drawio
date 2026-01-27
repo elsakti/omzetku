@@ -1,0 +1,73 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0" version="29.3.4">
+  <diagram name="Page-1" id="W0TOeIlh_I1OpB38mY3v">
+    <mxGraphModel dx="1426" dy="827" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="oARih9Jfu3rj96RnsMUY-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Payment Gateway atau Layanan Pembayarannya" vertex="1">
+          <mxGeometry height="30" width="320" x="275" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="oARih9Jfu3rj96RnsMUY-8" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;" value="Aplikasi" vertex="1">
+          <mxGeometry height="80" width="120" x="140" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="oARih9Jfu3rj96RnsMUY-13" edge="1" parent="1" source="oARih9Jfu3rj96RnsMUY-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="oARih9Jfu3rj96RnsMUY-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oARih9Jfu3rj96RnsMUY-9" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Actor" vertex="1">
+          <mxGeometry height="60" width="30" x="630" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="oARih9Jfu3rj96RnsMUY-10" edge="1" parent="1" source="oARih9Jfu3rj96RnsMUY-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0;entryDx=120;entryDy=50;entryPerimeter=0;" target="oARih9Jfu3rj96RnsMUY-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oARih9Jfu3rj96RnsMUY-1" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="&lt;div&gt;Midtrans&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="375" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="oARih9Jfu3rj96RnsMUY-15" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;" value="Aplikasi" vertex="1">
+          <mxGeometry height="80" width="120" x="140" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="oARih9Jfu3rj96RnsMUY-16" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Actor" vertex="1">
+          <mxGeometry height="60" width="30" x="630" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="oARih9Jfu3rj96RnsMUY-17" edge="1" parent="1" source="oARih9Jfu3rj96RnsMUY-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0;entryDx=120;entryDy=50;entryPerimeter=0;" target="oARih9Jfu3rj96RnsMUY-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oARih9Jfu3rj96RnsMUY-18" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Actor" vertex="1">
+          <mxGeometry height="60" width="30" x="410" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="oARih9Jfu3rj96RnsMUY-19" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;" value="PDAM" vertex="1">
+          <mxGeometry height="80" width="120" x="140" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="oARih9Jfu3rj96RnsMUY-20" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Actor" vertex="1">
+          <mxGeometry height="60" width="30" x="630" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="oARih9Jfu3rj96RnsMUY-24" edge="1" parent="1" source="oARih9Jfu3rj96RnsMUY-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0;entryDx=120;entryDy=50;entryPerimeter=0;" target="oARih9Jfu3rj96RnsMUY-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oARih9Jfu3rj96RnsMUY-27" edge="1" parent="1" source="oARih9Jfu3rj96RnsMUY-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="630" y="740" as="sourcePoint" />
+            <mxPoint x="500" y="740" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oARih9Jfu3rj96RnsMUY-26" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="Sistem Pembayaran QRIS" vertex="1">
+          <mxGeometry height="60" width="195" x="337.5" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="oARih9Jfu3rj96RnsMUY-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Sistem Pembayaran Online&amp;nbsp;&lt;br&gt;(1. harus puhya akun payment gateway&lt;br&gt;2. teradapat potongan biaya&amp;nbsp;&lt;h3&gt;0.7% QRIS&lt;/h3&gt;&amp;nbsp;setiap pembayaran )" vertex="1">
+          <mxGeometry height="30" width="335" x="267.5" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="oARih9Jfu3rj96RnsMUY-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Sistem Pembayaran Terkini" vertex="1">
+          <mxGeometry height="30" width="180" x="352.5" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="oARih9Jfu3rj96RnsMUY-31" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;" value="PDAM" vertex="1">
+          <mxGeometry height="80" width="120" x="140" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="oARih9Jfu3rj96RnsMUY-32" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Actor" vertex="1">
+          <mxGeometry height="60" width="30" x="630" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="oARih9Jfu3rj96RnsMUY-34" edge="1" parent="1" source="oARih9Jfu3rj96RnsMUY-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.983;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="oARih9Jfu3rj96RnsMUY-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
